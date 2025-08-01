@@ -1,0 +1,7 @@
+Testing residual-guided solver on 2D curl-curl problem (50 x 50)...
+Block Size: 2, Time: 60.1927 s, Iterations: 4155
+Block Size: 4, Time: 58.2557 s, Iterations: 4041
+Block Size: 8, Time: 57.4236 s, Iterations: 3989
+Block Size: 16, Time: 56.9568 s, Iterations: 3961
+Block Size: 32, Time: 56.749 s, Iterations: 3949
+Block Size: 64, Time: 55.4378 s, Iterations: 3858

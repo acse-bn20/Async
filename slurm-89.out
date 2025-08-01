@@ -1,0 +1,7 @@
+
+=== precond Solver ===
+Residual-Guided Async Timer (Blocked): Elapsed time: 36.7318 s
+precon: Elapsed time: 36.7391 s
+
+=== Residual-Guided Solver ===
+Residual-Guided Async Timer (Blocked): Elapsed time: 56.9232 s

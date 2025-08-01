@@ -1,0 +1,17 @@
+
+=== Strong-scaling test of residual_guided_solver ===
+Residual-Guided Async Timer (Blocked): Elapsed time: 2292.94 s
+Threads:  1 | time = 2293.0497 s | iters = 10000 | final rel-res = 0.0001
+Residual-Guided Async Timer (Blocked): Elapsed time: 2076.7169 s
+Threads:  2 | time = 2076.7941 s | iters = 8736 | final rel-res = 0.0000
+Residual-Guided Async Timer (Blocked): Elapsed time: 1316.9076 s
+Threads:  4 | time = 1316.9560 s | iters = 4791 | final rel-res = 0.0000
+Residual-Guided Async Timer (Blocked): Elapsed time: 740.2087 s
+Threads:  8 | time = 740.2423 s | iters = 2560 | final rel-res = 0.0000
+Residual-Guided Async Timer (Blocked): Elapsed time: 523.9302 s
+Threads: 16 | time = 523.9532 s | iters = 1335 | final rel-res = 0.0000
+Residual-Guided Async Timer (Blocked): Elapsed time: 442.0077 s
+Threads: 32 | time = 442.0263 s | iters = 687 | final rel-res = 0.0000
+Residual-Guided Async Timer (Blocked): Elapsed time: 2360.1974 s
+Threads:  1 | time = 2360.3324 s | iters = 10000 | final rel-res = 0.0001
+Results written to scaling_async.csv

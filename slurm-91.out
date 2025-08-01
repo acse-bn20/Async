@@ -1,0 +1,4 @@
+CPU Residual-Guided Solver: Elapsed time: 360.681 s
+GPU Residual-Guided Solver: Elapsed time: 360.672 s
+Final CPU residual: 9.97498e-07 (iters: 3590)
+Final GPU residual: 9.97498e-07 (iters: 3590)

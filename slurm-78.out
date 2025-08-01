@@ -1,0 +1,30 @@
+Running with 1 threads and problem size 20 x 20 = 400
+Residual-Guided Async Timer (Blocked): Elapsed time: 0.240924 s
+Threads: 1 | Final relative residual: 9.76608e-07 | Iterations: 673
+======================================================
+Total Solver Time: Elapsed time: 0.241761 s
+Running with 2 threads and problem size 28 x 28 = 784
+Residual-Guided Async Timer (Blocked): Elapsed time: 1.00499 s
+Threads: 2 | Final relative residual: 9.9968e-07 | Iterations: 721
+======================================================
+Total Solver Time: Elapsed time: 1.0067 s
+Running with 4 threads and problem size 40 x 40 = 1600
+Residual-Guided Async Timer (Blocked): Elapsed time: 5.6629 s
+Threads: 4 | Final relative residual: 9.889e-07 | Iterations: 791
+======================================================
+Total Solver Time: Elapsed time: 5.66653 s
+Running with 8 threads and problem size 56 x 56 = 3136
+Residual-Guided Async Timer (Blocked): Elapsed time: 26.0383 s
+Threads: 8 | Final relative residual: 9.95293e-07 | Iterations: 812
+======================================================
+Total Solver Time: Elapsed time: 26.046 s
+Running with 16 threads and problem size 80 x 80 = 6400
+Residual-Guided Async Timer (Blocked): Elapsed time: 166.313 s
+Threads: 16 | Final relative residual: 9.73932e-07 | Iterations: 851
+======================================================
+Total Solver Time: Elapsed time: 166.336 s
+Running with 32 threads and problem size 113 x 113 = 12769
+Residual-Guided Async Timer (Blocked): Elapsed time: 809.16 s
+Threads: 32 | Final relative residual: 9.97482e-07 | Iterations: 860
+======================================================
+Total Solver Time: Elapsed time: 809.231 s

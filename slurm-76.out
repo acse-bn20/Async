@@ -1,0 +1,27 @@
+Running with 1 threads and problem size 44 x 44 = 1936
+Residual-Guided Async Timer (Blocked): Elapsed time: 26.2168 s
+Threads: 1 | Final relative residual: 9.93796e-07 | Iterations: 3105
+======================================================
+Total Solver Time: Elapsed time: 26.2253 s
+Running with 2 threads and problem size 63 x 63 = 3969
+Residual-Guided Async Timer (Blocked): Elapsed time: 136.108 s
+Threads: 2 | Final relative residual: 9.84136e-07 | Iterations: 3508
+======================================================
+Total Solver Time: Elapsed time: 136.143 s
+Running with 4 threads and problem size 89 x 89 = 7921
+Residual-Guided Async Timer (Blocked): Elapsed time: 678.779 s
+Threads: 4 | Final relative residual: 9.98821e-07 | Iterations: 3796
+======================================================
+Total Solver Time: Elapsed time: 678.852 s
+Running with 8 threads and problem size 126 x 126 = 15876
+Residual-Guided Async Timer (Blocked): Elapsed time: 2946.94 s
+Threads: 8 | Final relative residual: 9.97949e-07 | Iterations: 4045
+======================================================
+Total Solver Time: Elapsed time: 2947.07 s
+Running with 16 threads and problem size 178 x 178 = 31684
+Residual-Guided Async Timer (Blocked): Elapsed time: 16426.8 s
+Threads: 16 | Final relative residual: 9.83596e-07 | Iterations: 4180
+======================================================
+terminate called after throwing an instance of 'std::bad_alloc'
+  what():  std::bad_alloc
+/var/lib/slurm-llnl/slurmd/job00076/slurm_script: line 2: 171329 Aborted                 (core dumped) ./weak_scaling
